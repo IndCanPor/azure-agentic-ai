@@ -1,0 +1,15 @@
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+pydantic==2.8.2
+python-dotenv==1.0.1
+
+# Azure SDK
+azure-identity==1.17.1
+azure-mgmt-resource==23.1.1
+azure-mgmt-compute==34.0.0
+azure-mgmt-storage==21.1.0
+azure-mgmt-network==25.3.0
+azure-mgmt-authorization==3.0.0
+
+# LLM client (choose one path inside llm_codegen.py)
+openai==1.51.0
